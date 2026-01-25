@@ -1,4 +1,4 @@
-# IDP Platform - Next.js Dashboard
+# 🚀 IDP Platform - Next.js Dashboard
 
 Production-ready Internal Developer Platform (IDP) dashboard built with Next.js 14, TypeScript, and Tailwind CSS.
 
